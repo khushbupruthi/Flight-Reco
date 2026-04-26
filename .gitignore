@@ -1,0 +1,16 @@
+# Uploaded ledger files — keep off GitHub
+BMS Ledger/
+TJ Ledger/
+Reco Result/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+env/
+.env
+
+# OS
+.DS_Store
+Thumbs.db
